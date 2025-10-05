@@ -1,0 +1,21 @@
+# AI File Compressor Requirements
+# Core Python libraries (most are built-in)
+# tkinter - GUI framework (built-in with Python)
+# pathlib - Path handling (built-in with Python 3.4+)
+# threading - Multi-threading (built-in)
+# json - JSON handling (built-in)
+# logging - Logging system (built-in)
+# datetime - Date/time handling (built-in)
+# hashlib - Hash functions (built-in)
+# shutil - File operations (built-in)
+# zipfile - ZIP compression (built-in)
+# gzip - GZIP compression (built-in)
+# bz2 - BZ2 compression (built-in)
+# lzma - XZ compression (built-in)
+# os - Operating system interface (built-in)
+
+# Optional: For enhanced functionality
+# pillow>=8.0.0  # Image processing (if you want to add image optimization)
+# psutil>=5.8.0  # System monitoring (if you want to add system resource monitoring)
+
+# No external dependencies required - uses only Python standard library!
